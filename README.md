@@ -1,6 +1,6 @@
 # Ridwan Azeez
 
-I’m a Senior Backend Engineer at Miva Open University. I build Go and PostgreSQL services for student enrolment, transcripts, and graduation. My work includes designing state transitions, testing edge cases, and debugging background jobs.
+I’m a senior backend engineer. I build Go and PostgreSQL services for student enrolment, transcripts, and graduation. My work includes designing state transitions, testing edge cases, and debugging background jobs.
 
 ## What I work on
 
